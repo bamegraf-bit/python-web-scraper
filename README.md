@@ -17,14 +17,27 @@ Script automatizado en **Python** diseñado para extraer información estructura
 ## ⚙️ Instalación y uso
 
 1. Clona este repositorio o descarga los archivos:
-   ```bash
-   git clone [https://github.com/bamegraf-bit/python-web-scraper.git](https://github.com/bamegraf-bit/python-web-scraper.git)
-   cd python-web-scraper
 
-   Instala las dependencias: pip install -r requirements.txt
+    git clone [https://github.com/bamegraf-bit/python-web-scraper.git](https://github.com/bamegraf-bit/python-web-scraper.git)
+    cd python-web-scraper
 
-   Ejecuta el extractor: python scraper.py
+2. Instala las dependencias:
 
-   📊 Estructura de los datos exportadosColumnaDescripciónEjemploProductoNombre completo del artículoA Light in the AtticPrecio_USDPrecio limpio en formato decimal51.77DisponibilidadEstado de inventarioDisponibleCalificacion_EstrellasValoración numérica (1 a 5)3URL_ProductoEnlace directo a la ficha del artículohttps://books.toscrape.com/...
+    pip install -r requirements.txt
 
-   Desarrollado por Juan Pablo — Lic. en Administración mención Informática | Automatización y Desarrollo Web.
+3. Ejecuta el extractor:
+
+    python scraper.py
+
+## 📊 Estructura de los datos exportados
+
+| Columna | Descripción | Ejemplo |
+| :--- | :--- | :--- |
+| `Producto` | Nombre completo del artículo | *A Light in the Attic* |
+| `Precio_USD` | Precio limpio en formato decimal | `51.77` |
+| `Disponibilidad` | Estado de inventario | `Disponible` |
+| `Calificacion_Estrellas` | Valoración numérica (1 a 5) | `3` |
+| `URL_Producto` | Enlace directo a la ficha del artículo | `[https://books.toscrape.com/](https://books.toscrape.com/)...` |
+
+---
+*Desarrollado por **Juan Pablo** — Lic. en Administración mención Informática | Automatización y Desarrollo Web.*
